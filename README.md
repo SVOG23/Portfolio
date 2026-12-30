@@ -1,12 +1,12 @@
 # Portfolio: Suraj Vaghela
 
-A static portfolio site that walks recruiters through three projects without making the
+A static portfolio site that walks recruiters through four projects without making the
 underlying repositories public. Plain HTML, CSS and JavaScript: no framework, no build step,
 no dependencies.
 
 Live at **https://svog23.github.io/Portfolio/**
 
-**Projects covered:** Vouchlist · Troop · ModelMarketplace
+**Projects covered:** Vouchlist · Troop · unrot · ModelMarketplace
 
 ## Design
 
@@ -14,7 +14,7 @@ The profile puts Suraj’s role, prior employers, availability, resume and conta
 beside his projects. On smaller screens the profile comes first, with section links
 always available in the header.
 
-- Three project descriptions lead with the product and its results, followed by technical
+- Four project descriptions lead with the product and its results, followed by technical
   details, tools and public links where available.
 - Work history, education, certifications and skills follow the projects.
 - Georgia headings, IBM Plex Sans text and thin rules separate sections. Blue highlights
