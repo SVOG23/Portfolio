@@ -4,11 +4,11 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Suraj Vaghela: Software Engineer</title>
-<meta name="description" content="Suraj Vaghela builds and ships software products: Vouchlist, ModelMarketplace, unrot and Kivo. Informatics student at the University of Washington and founder of ALPHABYTE." />
+<meta name="description" content="Suraj Vaghela builds and ships software products: Troop, Vouchlist, ModelMarketplace, unrot and Kivo. Informatics student at the University of Washington and founder of ALPHABYTE." />
 <meta name="author" content="Suraj Vaghela" />
 <meta name="theme-color" content="#0A1A1E" />
 <meta property="og:title" content="Suraj Vaghela: Software Engineer" />
-<meta property="og:description" content="I build products and ship them. An app on both app stores, a marketplace handling real payments, and an open-source developer tool." />
+<meta property="og:description" content="I build products and ship them. A Mac app for running AI coding agents, an app on both app stores, and an open-source developer tool." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://svog23.github.io/Portfolio/" />
 <meta property="og:image" content="https://svog23.github.io/Portfolio/assets/suraj-vaghela.jpg" />
@@ -37,7 +37,7 @@
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="nav-resume" href="assets/resume.pdf" download="Suraj-Vaghela-Resume.pdf">
+    <a class="nav-resume" href="assets/resume.pdf?v=20261229" download="Suraj-Vaghela-Resume.pdf">
       <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></svg>
       <span><span class="nav-resume-word">Download </span>Resume</span>
     </a>
@@ -76,8 +76,8 @@
     <div class="hero-grid">
       <p class="hero-body" data-seq="5">
         I'm an informatics student at the University of Washington and the founder of
-        ALPHABYTE. I've put an app on the App Store and Google Play, built a marketplace
-        that handles real money, and released a developer tool anyone can install.
+        ALPHABYTE. I've put an app on the App Store and Google Play, released a Mac app for
+        running a team of AI coding agents, and published a developer tool anyone can install.
       </p>
       <p class="hero-meta" data-seq="5">
         Most of the code is private, so each project is written up here: what it does,
@@ -95,6 +95,11 @@
     </div>
 
     <nav class="index" data-seq="7" aria-label="Projects">
+      <a href="#troop">
+        <span class="index-name">Troop</span>
+        <span class="index-desc">Run a team of AI coding agents from one Mac app</span>
+        <span class="index-status status-live">Available for macOS</span>
+      </a>
       <a href="#vouchlist">
         <span class="index-name">Vouchlist</span>
         <span class="index-desc">Local recommendations from people you actually know</span>
@@ -146,9 +151,10 @@
           something goes wrong. Getting those right is what separates a demo from a product.
         </p>
         <p>
-          Before ALPHABYTE I prototyped a Python ticket recommender at CloudifyAI Solutions, and
-          I researched spiking neural networks as energy-efficient AI at Tech Mahindra's Makers Lab. I also work daily with AI coding tools, which is how I ended up building
-          one of my own.
+          Before ALPHABYTE I built a Python support-ticket recommender at CloudifyAI Solutions, and
+          I researched spiking neural networks for energy-efficient AI at Tech Mahindra's Makers
+          Lab. I also work daily with AI coding tools, which is how I ended up building two of
+          my own: Troop and unrot.
         </p>
         <p class="about-ask">
           I'm looking for software engineering and machine learning internships or new-grad
@@ -160,7 +166,7 @@
           <div class="mini-card">
             <p class="label">Education</p>
             <p class="mini-title">Bachelor of Science in Informatics <span>(Data Science)</span></p>
-            <p class="mini-sub">University of Washington · Seattle, WA · Expected June 2027</p>
+            <p class="mini-sub">University of Washington · Seattle, WA</p>
             <ul class="mini-list">
               <li>GPA: 3.51/4.00</li>
               <li>Dean’s List (2024, 2025, 2026)</li>
@@ -207,12 +213,47 @@
   <div class="wrap">
     <header class="section-head reveal">
       <p class="label">Projects</p>
-      <h2>Four things I've built.</h2>
+      <h2>Five things I've built.</h2>
       <p class="section-sub">
         Each one started as a problem worth solving. Here's what it does and where it stands,
         happy to go deeper on any of them.
       </p>
     </header>
+
+    <article class="project reveal" id="troop">
+      <header class="project-head">
+        <h3 class="project-title">Troop</h3>
+        <div class="project-tags">
+          <span class="tag tag-live">Available for macOS</span>
+          <span class="tag">Developer tool</span>
+        </div>
+      </header>
+      <p class="project-tagline">Run a team of AI coding agents from one Mac app.</p>
+
+      <div class="project-links">
+        <a class="jump jump-go" href="https://github.com/SVOG23/troop-releases/releases/latest" target="_blank" rel="noopener">Download for Mac<span class="jump-arrow" aria-hidden="true">↗</span></a>
+        <span class="jump jump-locked">Code kept private</span>
+      </div>
+
+      <p class="project-desc">Troop is a macOS app for setting up and talking to AI coding agents: Claude Code, Codex and Cursor. Each agent gets its own role and its own folder, and you work with it through direct messages, with streaming replies, message queues and scheduled tasks.</p>
+
+      <div class="case" data-case>
+        <div class="case-head">
+          <span class="case-col-a">The problem</span>
+          <span class="case-col-b">What came of it</span>
+        </div>
+        <div class="case-rule" aria-hidden="true"></div>
+        <div class="case-body">
+          <p class="case-problem">AI coding agents each live in their own tool. Using several at once means passing work between them by hand and keeping track of who is doing what.</p>
+          <p class="case-result">Released publicly for Apple Silicon Macs. In a Team, a Lead agent delegates tasks by role and combines the progress into one report. A Ship-a-fix template has Lead, Builder and Reviewer bots pick a GitHub issue, branch a solution and review the code. Troop uses each tool’s official login and never stores those login tokens.</p>
+        </div>
+      </div>
+
+      <dl class="facts">
+        <div><dt>My role</dt><dd>Creator: product and engineering</dd></div>
+        <div><dt>Built with</dt><dd>Tauri 2 · Rust · React · TypeScript</dd></div>
+      </dl>
+    </article>
 
     <article class="project reveal" id="vouchlist">
       <header class="project-head">
@@ -239,7 +280,7 @@
         <div class="case-rule" aria-hidden="true"></div>
         <div class="case-body">
           <p class="case-problem">Online reviews are anonymous and easy to fake, so it's hard to know who is actually behind a rating. Meanwhile the people whose taste you genuinely trust (friends, neighbours, family) aren't the ones writing them.</p>
-          <p class="case-result">Shipped to the App Store and Google Play as sole engineer, reaching 76 users. Friends are matched without the backend holding readable contacts. Scout, an AI assistant (in beta with testers), answers plain-English requests like “affordable 4+ star restaurants in Australia” with friends’ vouches for home-service pros, restaurants, bars, and travel.</p>
+          <p class="case-result">Shipped to the App Store and Google Play as sole engineer, reaching 80 users. Friends are matched without the backend holding readable contacts. Scout, an AI assistant (in beta with testers), answers plain-English requests like “affordable 4+ star restaurants in Australia” with friends’ vouches for home-service pros, restaurants, bars, and travel.</p>
         </div>
       </div>
 
@@ -273,7 +314,7 @@
         <div class="case-rule" aria-hidden="true"></div>
         <div class="case-body">
           <p class="case-problem">Developers who train genuinely useful models have nowhere natural to sell them, and buyers have no safe way to pay for something they can't inspect first.</p>
-          <p class="case-result">Won a UW iStartup Lab Micro-Grant. Four Stripe payment options (purchase, lease, auction, seller subscriptions) and seller payouts via Stripe Connect.</p>
+          <p class="case-result">Won a UW iStartup Lab Micro-Grant. Supports direct purchases, auctions and seller subscriptions, with seller payouts through Stripe Connect.</p>
         </div>
       </div>
 
@@ -370,11 +411,10 @@
           <h3>Founder &amp; Software Engineer</h3>
           <p class="role-org">ALPHABYTE · Seattle, WA</p>
           <ul>
-            <li>Shipped Vouchlist, a friend-sourced local recommendations app, to the App Store and Google Play as sole engineer, reaching 76 users; built and submitted iOS and Android releases with Expo EAS.</li>
-            <li>Set up a CI/CD workflow with AI code review: a second agent reviews every GitHub pull request and either approves it or sends fixes back to the builder agent before merge.</li>
-            <li>Built Scout, an AI assistant (in beta with testers) that answers plain-English requests like “affordable 4+ star restaurants in Australia” with friends’ vouches for home-service pros, restaurants, bars, and travel, using Apple’s on-device LLM and returning only results the user has permission to see.</li>
-            <li>Protected user data with Supabase row-level security and SHA-256 contact hashing, so friends are matched without the backend holding readable contacts; added phone-OTP login (Twilio Verify).</li>
-            <li>Build every product by directing AI coding agents (Claude Code, Codex): own product design, feature planning, testing, and iteration while the agents write the code.</li>
+            <li>Shipped Vouchlist, a network-sourced local recommendations app, to the App Store and Google Play as sole engineer, reaching 80 users. Built and submitted iOS and Android releases using Expo EAS.</li>
+            <li>Established a CI workflow integrated with AI code review where an automated reviewer inspects each GitHub pull request to approve code or return fixes before merging.</li>
+            <li>Protected user data with Supabase row-level security and SHA-256 contact hashing to match friends without storing readable contacts, and integrated phone-OTP authentication via Twilio Verify.</li>
+            <li>Directed AI coding assistants (Claude Code, Codex) across product design, feature planning, testing, and iteration to deliver product features efficiently.</li>
           </ul>
         </div>
       </li>
@@ -385,7 +425,7 @@
           <h3>Software Engineer Intern</h3>
           <p class="role-org">CloudifyAI Solutions, Inc. · Seattle, WA</p>
           <ul>
-            <li>Prototyped a Python ticket recommender on about 2,500 support tickets: NLTK text cleaning, vector embeddings, and top-5 retrieval of similar past resolutions by cosine similarity, improving on TF-IDF.</li>
+            <li>Developed a Python-based support ticket solution recommender for 2,500+ support tickets using NLTK text cleaning, vector embeddings, and top-5 retrieval of similar past resolutions by cosine similarity, improving on TF-IDF.</li>
             <li>Built an n8n workflow that sent each incoming ticket to the Python recommender and emailed suggested resolutions back to the customer.</li>
           </ul>
         </div>
@@ -397,7 +437,7 @@
           <h3>Machine Learning Research Intern</h3>
           <p class="role-org">Tech Mahindra (Makers Lab) · Redmond, WA</p>
           <ul>
-            <li>Researched spiking neural networks (rate/temporal coding, STDP) as energy-efficient AI; presented my findings.</li>
+            <li>Researched spiking neural networks, focusing on rate and temporal coding as well as STDP for energy-efficient AI systems, and presented findings to leadership.</li>
           </ul>
         </div>
       </li>
@@ -416,15 +456,19 @@
     <div class="skills">
       <div class="skill-group reveal">
         <p class="label">Languages</p>
-        <ul><li>Python</li><li>Java</li><li>SQL</li><li>R</li></ul>
+        <ul><li>Python</li><li>TypeScript</li><li>Rust</li><li>Java</li><li>SQL</li><li>R</li><li>HTML/CSS</li></ul>
       </div>
       <div class="skill-group reveal">
-        <p class="label">Platforms</p>
-        <ul><li>Supabase (row-level security)</li><li>Stripe (payments)</li><li>Docker (test environments)</li></ul>
+        <p class="label">Frameworks</p>
+        <ul><li>React</li><li>React Native</li><li>Tauri 2</li><li>Next.js</li></ul>
       </div>
       <div class="skill-group reveal">
-        <p class="label">AI &amp; developer tools</p>
-        <ul><li>Claude Code</li><li>Codex</li><li>Cursor</li><li>n8n</li><li>Git &amp; GitHub</li><li>Embeddings &amp; semantic search</li></ul>
+        <p class="label">Developer tools</p>
+        <ul><li>Claude Code</li><li>Codex</li><li>Cursor</li><li>Git &amp; GitHub</li><li>n8n</li><li>Expo EAS</li><li>Supabase</li><li>Stripe</li><li>Twilio Verify</li><li>OAuth</li></ul>
+      </div>
+      <div class="skill-group reveal">
+        <p class="label">AI &amp; libraries</p>
+        <ul><li>NLTK</li><li>Vector embeddings</li><li>TF-IDF</li><li>Cosine similarity</li><li>Semantic search</li></ul>
       </div>
     </div>
   </div>
