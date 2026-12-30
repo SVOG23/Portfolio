@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Suraj Vaghela: Software Engineer</title>
 <meta name="description" content="Suraj Vaghela builds and ships software products: Troop, Vouchlist, ModelMarketplace, unrot and Kivo. Informatics student at the University of Washington and founder of ALPHABYTE." />
 <meta name="author" content="Suraj Vaghela" />
-<meta name="theme-color" content="#0A1A1E" />
+<meta name="theme-color" content="#181919" />
 <meta property="og:title" content="Suraj Vaghela: Software Engineer" />
 <meta property="og:description" content="I build products and ship them. A Mac app for running AI coding agents, an app on both app stores, and an open-source developer tool." />
 <meta property="og:type" content="website" />
@@ -16,517 +16,167 @@
 <meta name="twitter:card" content="summary" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;450;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/styles.css?v=20260923" />
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230A1A1E'/><rect x='16' y='47' width='68' height='6' rx='3' fill='%235FD3C6'/><rect x='16' y='28' width='40' height='6' rx='3' fill='%23E9A63F'/></svg>" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css?v=20261229-1" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232044a4'/%3E%3Ctext x='4' y='46' font-size='40' fill='white'%3ESV%3C/text%3E%3C/svg%3E" />
 </head>
-<body>
-
-<a class="skip-link" href="#main">Skip to content</a>
-
-<header class="nav" id="nav">
-  <div class="wrap nav-inner">
-    <a class="brand" href="#top" aria-label="Suraj Vaghela, top of page">
-      <span class="brand-rules" aria-hidden="true"><i></i><i></i></span>
-      <span class="brand-name">Suraj Vaghela</span>
-    </a>
-    <nav class="nav-links" aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
+<body id="top">
+<a class="skip" href="#main">Skip to projects</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#about" aria-label="About Suraj Vaghela">SV</a>
+    <nav aria-label="Sections">
+      <a href="#work">Projects</a>
       <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="nav-resume" href="assets/resume.pdf?v=20261229" download="Suraj-Vaghela-Resume.pdf">
-      <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></svg>
-      <span><span class="nav-resume-word">Download </span>Resume</span>
-    </a>
-    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch colour theme">
+    <button hidden class="theme-toggle" id="themeToggle" type="button" aria-label="Switch colour theme">
       <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.2v2.3M12 19.5v2.3M4.3 4.3l1.6 1.6M18.1 18.1l1.6 1.6M2.2 12h2.3M19.5 12h2.3M4.3 19.7l1.6-1.6M18.1 5.9l1.6-1.6"/></svg>
       <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1Z"/></svg>
     </button>
   </div>
-  <div class="nav-progress" id="navProgress" aria-hidden="true"></div>
 </header>
-
-<main id="main">
-
-<!-- ═══════════════ HERO ═══════════════ -->
-<section class="hero" id="top">
-  <div class="wrap">
-    <div class="hero-intro">
-    <figure class="portrait hero-portrait" data-seq="1">
-      <div class="portrait-frame" id="portraitFrame">
-        <img id="portrait" src="assets/suraj-vaghela.jpg" alt="Suraj Vaghela" width="480" height="480" fetchpriority="high"
-             data-sources="assets/suraj-vaghela.jpg,assets/suraj-vaghela.jpeg,assets/suraj-vaghela.png,assets/suraj-vaghela.webp,assets/portrait.jpg,assets/portrait.png" />
-        <span class="portrait-mono" aria-hidden="true">SV</span>
+<main class="wrap" id="about">
+  <section class="profile" aria-labelledby="name">
+    <div class="identity">
+      <img src="assets/suraj-vaghela.jpg" alt="Suraj Vaghela" width="112" height="112" fetchpriority="high" />
+      <div>
+        <h1 id="name">Suraj Vaghela</h1>
+        <p class="title">Software Engineer</p>
+        <p class="location">Seattle, WA</p>
       </div>
-    </figure>
-
-    <div class="hero-copy">
-    <p class="hero-eyebrow" data-seq="1">Suraj Vaghela · Seattle, WA · Founder, ALPHABYTE</p>
-
-    <h1 class="hero-thesis">
-      <span class="line" data-seq="2"><span>I build products,</span></span>
-      <span class="line" data-seq="3"><span>and I ship them.</span></span>
-    </h1>
-
-    <div class="boundary-rule hero-rule" data-seq="4" aria-hidden="true"></div>
-
-    <div class="hero-grid">
-      <p class="hero-body" data-seq="5">
-        I'm an informatics student at the University of Washington and the founder of
-        ALPHABYTE. I've put an app on the App Store and Google Play, released a Mac app for
-        running a team of AI coding agents, and published a developer tool anyone can install.
-      </p>
-      <p class="hero-meta" data-seq="5">
-        Most of the code is private, so each project is written up here: what it does,
-        why it exists, and where it stands.
-      </p>
     </div>
-    </div>
-    </div>
-
-    <div class="hero-actions" data-seq="6">
-      <a class="btn btn-primary" href="#work">See the projects</a>
-      <a class="btn" href="mailto:suvaghela23@gmail.com">Email</a>
-      <a class="btn" href="https://www.linkedin.com/in/suvaghela" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="https://github.com/SVOG23" target="_blank" rel="noopener">GitHub</a>
-    </div>
-
-    <nav class="index" data-seq="7" aria-label="Projects">
-      <a href="#troop">
-        <span class="index-name">Troop</span>
-        <span class="index-desc">Run a team of AI coding agents from one Mac app</span>
-        <span class="index-status status-live">Available for macOS</span>
+    <p>I build mobile apps and developer tools. I founded ALPHABYTE and study Informatics at the University of Washington.</p>
+    <p>I interned at CloudifyAI Solutions in software engineering and at Tech Mahindra in machine learning research.</p>
+    <p>Open to software engineering and machine learning internships and new-grad roles.</p>
+    <div class="actions">
+      <a class="resume" href="assets/resume.pdf?v=20261229" download="Suraj-Vaghela-Resume.pdf">Resume
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></svg>
       </a>
-      <a href="#vouchlist">
-        <span class="index-name">Vouchlist</span>
-        <span class="index-desc">Local recommendations from people you actually know</span>
-        <span class="index-status status-live">Live on iOS &amp; Android</span>
-      </a>
-      <a href="#modelmarketplace">
-        <span class="index-name">ModelMarketplace</span>
-        <span class="index-desc">A marketplace for machine-learning models</span>
-        <span class="index-status status-award">Grant-funded</span>
-      </a>
-      <a href="#unrot">
-        <span class="index-name">unrot</span>
-        <span class="index-desc">Keeps AI coding assistants from following stale instructions</span>
-        <span class="index-status status-live">Free and open source</span>
-      </a>
-      <a href="#kivo">
-        <span class="index-name">Kivo</span>
-        <span class="index-desc">Rent sports gear from people nearby, by the hour</span>
-        <span class="index-status">Nearing App Store release</span>
-      </a>
-    </nav>
-  </div>
-</section>
-
-<!-- ═══════════════ ABOUT ═══════════════ -->
-<section class="section" id="about">
-  <div class="wrap">
-    <header class="section-head reveal">
-      <p class="label">About</p>
-      <h2>I like the part where it reaches real people.</h2>
-    </header>
-
-    <div class="about-grid">
-      <div class="about-copy reveal">
-        <p class="lede">
-          I'm a Seattle-based engineer studying informatics with a data science focus at the
-          University of Washington, and the founder of ALPHABYTE.
-        </p>
-        <p>
-          What I enjoy is taking an idea all the way: sitting with the problem, designing how
-          it should work, building it, and then getting it in front of people. A project doesn't
-          feel finished to me until someone who isn't me is using it. That's why the work below
-          is products rather than exercises: an app you can download today, a marketplace that
-          moves real money, a tool other developers can install.
-        </p>
-        <p>
-          I care most about the parts users never see but always feel: that payments are
-          correct, that private information stays private, that things keep working when
-          something goes wrong. Getting those right is what separates a demo from a product.
-        </p>
-        <p>
-          Before ALPHABYTE I built a Python support-ticket recommender at CloudifyAI Solutions, and
-          I researched spiking neural networks for energy-efficient AI at Tech Mahindra's Makers
-          Lab. I also work daily with AI coding tools, which is how I ended up building two of
-          my own: Troop and unrot.
-        </p>
-        <p class="about-ask">
-          I'm looking for software engineering and machine learning internships or new-grad
-          roles where I can own something end to end.
-        </p>
-      </div>
-
-      <div class="about-cards reveal">
-          <div class="mini-card">
-            <p class="label">Education</p>
-            <p class="mini-title">Bachelor of Science in Informatics <span>(Data Science)</span></p>
-            <p class="mini-sub">University of Washington · Seattle, WA</p>
-            <ul class="mini-list">
-              <li>GPA: 3.51/4.00</li>
-              <li>Dean’s List (2024, 2025, 2026)</li>
-              <li>iStartup Lab Micro-Grant (2026)</li>
-            </ul>
-            <p class="label label-inline">Coursework</p>
-            <p class="mini-course">
-              Data Structures &amp; Algorithms · Machine Learning · Artificial Intelligence ·
-              Research Methods
-            </p>
-          </div>
-          <div class="mini-card">
-            <p class="label">Certifications</p>
-            <ul class="certs">
-              <li>
-                <span class="cert-name">Agents and Workflows</span>
-                <span class="cert-by">OpenAI · 2026</span>
-              </li>
-              <li>
-                <span class="cert-name">Applied AI Foundations</span>
-                <span class="cert-by">OpenAI · 2026</span>
-              </li>
-              <li>
-                <span class="cert-name">AI Fluency Framework &amp; Foundations</span>
-                <span class="cert-by">Anthropic · 2026</span>
-              </li>
-              <li>
-                <span class="cert-name">Generative AI Fundamentals</span>
-                <span class="cert-by">Google Cloud</span>
-              </li>
-            </ul>
-            <p class="certs-note">
-              Verifiable on
-              <a href="https://www.linkedin.com/in/suvaghela" target="_blank" rel="noopener">LinkedIn</a>
-            </p>
-          </div>
-        </div>
+      <a href="mailto:suvaghela23@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/suvaghela">LinkedIn</a>
+      <a href="https://github.com/SVOG23">GitHub</a>
     </div>
-  </div>
-</section>
+  </section>
+  <div class="content" id="main">
+    <section id="work">
+      <h2>Projects</h2>
+      <article id="vouchlist">
+        <h3><a href="#vouchlist">Vouchlist</a></h3>
+        <p>An app for finding local businesses and travel tips through friends. As sole engineer, I shipped the app to iOS and Android and reached 80 users.</p>
+        <p>I built friend matching without storing readable contacts on the server. Scout, an AI assistant in beta, searches friends’ recommendations in plain English.</p>
+        <p class="stack">Expo EAS · Supabase · Twilio Verify · Apple’s on-device LLM</p>
+        <a class="external" href="https://www.vouchlist.app/">Visit Vouchlist</a>
+      </article>
 
-<!-- ═══════════════ WORK ═══════════════ -->
-<section class="section section-work" id="work">
-  <div class="wrap">
-    <header class="section-head reveal">
-      <p class="label">Projects</p>
-      <h2>Five things I've built.</h2>
-      <p class="section-sub">
-        Each one started as a problem worth solving. Here's what it does and where it stands,
-        happy to go deeper on any of them.
-      </p>
-    </header>
+      <article id="troop">
+        <h3><a href="#troop">Troop</a></h3>
+        <p>I built and released a Mac app for running Claude Code, Codex and Cursor together. Each agent has its own role, folder and message queue.</p>
+        <p>A lead agent delegates tasks and combines results. One built-in workflow takes a GitHub issue through implementation and code review. Troop uses each tool’s login without storing its tokens.</p>
+        <p class="stack">Tauri 2 · Rust · React · TypeScript</p>
+        <a class="external" href="https://github.com/SVOG23/troop-releases/releases/latest">Download for Mac (Apple Silicon)</a>
+      </article>
 
-    <article class="project reveal" id="troop">
-      <header class="project-head">
-        <h3 class="project-title">Troop</h3>
-        <div class="project-tags">
-          <span class="tag tag-live">Available for macOS</span>
-          <span class="tag">Developer tool</span>
-        </div>
-      </header>
-      <p class="project-tagline">Run a team of AI coding agents from one Mac app.</p>
+      <article id="unrot">
+        <h3><a href="#unrot">unrot</a></h3>
+        <p>I created and maintain an open-source tool that checks AI coding instructions against the codebase. It caught 354 of 356 planted errors with no false alarms across 440 correct examples.</p>
+        <p>I ran it on 69 open-source projects. Microsoft VS Code, PostHog, n8n and OpenSRE merged fixes after I reported the findings.</p>
+        <p class="stack">TypeScript · npm</p>
+        <a class="external" href="https://github.com/unrot-dev/unrot">GitHub</a>
+        <a class="external" href="https://www.npmjs.com/package/unrot">Install via npm</a>
+      </article>
 
-      <div class="project-links">
-        <a class="jump jump-go" href="https://github.com/SVOG23/troop-releases/releases/latest" target="_blank" rel="noopener">Download for Mac<span class="jump-arrow" aria-hidden="true">↗</span></a>
-        <span class="jump jump-locked">Code kept private</span>
-      </div>
+      <article id="modelmarketplace">
+        <h3><a href="#modelmarketplace">ModelMarketplace</a></h3>
+        <p>At ALPHABYTE, I built a marketplace for developers to sell trained machine learning models. The project won a UW iStartup Lab Micro-Grant.</p>
+        <p>Buyers can purchase models directly, bid in auctions or subscribe to sellers. Stripe Connect handles payouts.</p>
+        <p class="stack">Next.js · Supabase · Stripe</p>
+      </article>
 
-      <p class="project-desc">Troop is a macOS app for setting up and talking to AI coding agents: Claude Code, Codex and Cursor. Each agent gets its own role and its own folder, and you work with it through direct messages, with streaming replies, message queues and scheduled tasks.</p>
+      <article id="kivo">
+        <h3><a href="#kivo">Kivo</a></h3>
+        <p>I built a mobile app for renting and lending sports gear by the hour. It’s nearing App Store release.</p>
+        <p>Renters find gear on a map and confirm handover with a code. Stripe bills for time used and pays owners automatically.</p>
+        <p class="stack">React Native · Stripe</p>
+      </article>
+    </section>
 
-      <div class="case" data-case>
-        <div class="case-head">
-          <span class="case-col-a">The problem</span>
-          <span class="case-col-b">What came of it</span>
-        </div>
-        <div class="case-rule" aria-hidden="true"></div>
-        <div class="case-body">
-          <p class="case-problem">AI coding agents each live in their own tool. Using several at once means passing work between them by hand and keeping track of who is doing what.</p>
-          <p class="case-result">Released publicly for Apple Silicon Macs. In a Team, a Lead agent delegates tasks by role and combines the progress into one report. A Ship-a-fix template has Lead, Builder and Reviewer bots pick a GitHub issue, branch a solution and review the code. Troop uses each tool’s official login and never stores those login tokens.</p>
-        </div>
-      </div>
+    <section id="experience">
+      <h2>Experience</h2>
+      <article>
+        <h3>ALPHABYTE</h3>
+        <p class="position">Founder &amp; Software Engineer</p>
+        <p class="meta">Mar 2026 – Present · Seattle, WA</p>
+        <ul>
+          <li>Built and submitted Vouchlist releases for both app stores with Expo EAS.</li>
+          <li>Used Supabase row-level security, SHA-256 contact hashing and phone verification through Twilio Verify to protect user data.</li>
+          <li>Set up automated AI review for GitHub pull requests and directed Claude Code and Codex across design, planning and testing.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>CloudifyAI Solutions, Inc.</h3>
+        <p class="position">Software Engineer Intern</p>
+        <p class="meta">Jun 2025 – Nov 2025 · Seattle, WA</p>
+        <ul>
+          <li>Built a Python recommender for 2,500+ support tickets. Used NLTK, embeddings and cosine similarity to retrieve the five closest past resolutions, improving on TF-IDF.</li>
+          <li>Automated ticket intake and email replies with suggested resolutions using n8n.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Tech Mahindra (Makers Lab)</h3>
+        <p class="position">Machine Learning Research Intern</p>
+        <p class="meta">Aug 2024 – Sep 2024 · Redmond, WA</p>
+        <p>Researched rate coding, temporal coding and STDP in spiking neural networks for energy-efficient AI. Presented findings to leadership.</p>
+      </article>
+    </section>
 
-      <dl class="facts">
-        <div><dt>My role</dt><dd>Creator: product and engineering</dd></div>
-        <div><dt>Built with</dt><dd>Tauri 2 · Rust · React · TypeScript</dd></div>
+    <section id="education">
+      <h2>Education</h2>
+      <article>
+        <h3>University of Washington</h3>
+        <p class="position">Bachelor of Science in Informatics (Data Science)</p>
+        <p class="meta">Seattle, WA · GPA 3.51/4.00</p>
+        <p>Dean’s List (2024, 2025, 2026) · iStartup Lab Micro-Grant (2026)</p>
+        <p>Coursework includes Data Structures &amp; Algorithms, Machine Learning, Artificial Intelligence and Research Methods.</p>
+      </article>
+      <article>
+        <h3>Certifications</h3>
+        <ul>
+          <li>Agents and Workflows · OpenAI, 2026</li>
+          <li>Applied AI Foundations · OpenAI, 2026</li>
+          <li>AI Fluency Framework &amp; Foundations · Anthropic, 2026</li>
+          <li>Generative AI Fundamentals · Google Cloud</li>
+        </ul>
+        <a class="external" href="https://www.linkedin.com/in/suvaghela">Verify on LinkedIn</a>
+      </article>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl>
+        <dt>Languages</dt>
+        <dd>Python, TypeScript, Rust, Java, SQL, R, HTML/CSS</dd>
+        <dt>Frameworks</dt>
+        <dd>React, React Native, Tauri 2, Next.js</dd>
+        <dt>Developer tools</dt>
+        <dd>Claude Code, Codex, Cursor, Git &amp; GitHub, n8n, Expo EAS, Supabase, Stripe, Twilio Verify, OAuth</dd>
+        <dt>AI &amp; libraries</dt>
+        <dd>NLTK, vector embeddings, TF-IDF, cosine similarity, semantic search</dd>
       </dl>
-    </article>
+    </section>
 
-    <article class="project reveal" id="vouchlist">
-      <header class="project-head">
-        <h3 class="project-title">Vouchlist</h3>
-        <div class="project-tags">
-          <span class="tag tag-live">Live on iOS &amp; Android</span>
-          <span class="tag">ALPHABYTE</span>
-        </div>
-      </header>
-      <p class="project-tagline">Local recommendations from people you actually know.</p>
-
-      <div class="project-links">
-        <a class="jump jump-go" href="https://www.vouchlist.app/" target="_blank" rel="noopener">vouchlist.app<span class="jump-arrow" aria-hidden="true">↗</span></a>
-        <span class="jump jump-locked">Code kept private</span>
-      </div>
-
-      <p class="project-desc">Vouchlist replaces the anonymous five-star review with a recommendation from someone in your circle. You find a plumber, a restaurant or a place to travel because a real person you know stood behind it. I'm the sole engineer: I designed and built the whole product and took it through both app store reviews.</p>
-
-      <div class="case" data-case>
-        <div class="case-head">
-          <span class="case-col-a">The problem</span>
-          <span class="case-col-b">What came of it</span>
-        </div>
-        <div class="case-rule" aria-hidden="true"></div>
-        <div class="case-body">
-          <p class="case-problem">Online reviews are anonymous and easy to fake, so it's hard to know who is actually behind a rating. Meanwhile the people whose taste you genuinely trust (friends, neighbours, family) aren't the ones writing them.</p>
-          <p class="case-result">Shipped to the App Store and Google Play as sole engineer, reaching 80 users. Friends are matched without the backend holding readable contacts. Scout, an AI assistant (in beta with testers), answers plain-English requests like “affordable 4+ star restaurants in Australia” with friends’ vouches for home-service pros, restaurants, bars, and travel.</p>
-        </div>
-      </div>
-
-      <dl class="facts">
-        <div><dt>My role</dt><dd>Founder and sole engineer: design, product and engineering</dd></div>
-        <div><dt>Built with</dt><dd>Expo EAS · Supabase · Twilio Verify · Apple’s on-device LLM</dd></div>
-      </dl>
-    </article>
-
-    <article class="project reveal" id="modelmarketplace">
-      <header class="project-head">
-        <h3 class="project-title">ModelMarketplace</h3>
-        <div class="project-tags">
-          <span class="tag tag-award">iStartup Lab Micro-Grant</span>
-          <span class="tag">ALPHABYTE</span>
-        </div>
-      </header>
-      <p class="project-tagline">A marketplace where developers sell the machine-learning models they have trained.</p>
-
-      <div class="project-links">
-        <span class="jump jump-locked">Code kept private</span>
-      </div>
-
-      <p class="project-desc">Training a good model takes real time and skill, but there's no obvious place to sell one. ModelMarketplace gives developers somewhere to list their work and gives buyers a trustworthy way to pay for it.</p>
-
-      <div class="case" data-case>
-        <div class="case-head">
-          <span class="case-col-a">The problem</span>
-          <span class="case-col-b">What came of it</span>
-        </div>
-        <div class="case-rule" aria-hidden="true"></div>
-        <div class="case-body">
-          <p class="case-problem">Developers who train genuinely useful models have nowhere natural to sell them, and buyers have no safe way to pay for something they can't inspect first.</p>
-          <p class="case-result">Won a UW iStartup Lab Micro-Grant. Supports direct purchases, auctions and seller subscriptions, with seller payouts through Stripe Connect.</p>
-        </div>
-      </div>
-
-      <dl class="facts">
-        <div><dt>My role</dt><dd>Founder: product and engineering</dd></div>
-        <div><dt>Built with</dt><dd>Next.js · Supabase · Stripe</dd></div>
-      </dl>
-    </article>
-
-    <article class="project reveal" id="unrot">
-      <header class="project-head">
-        <h3 class="project-title">unrot</h3>
-        <div class="project-tags">
-          <span class="tag tag-open">Free and open source</span>
-          <span class="tag">Developer tool</span>
-        </div>
-      </header>
-      <p class="project-tagline">Catches out-of-date instructions before they mislead an AI coding assistant.</p>
-
-      <div class="project-links">
-        <a class="jump jump-go" href="https://github.com/unrot-dev/unrot" target="_blank" rel="noopener">See it on GitHub<span class="jump-arrow" aria-hidden="true">↗</span></a>
-        <a class="jump jump-go" href="https://www.npmjs.com/package/unrot" target="_blank" rel="noopener">Install it<span class="jump-arrow" aria-hidden="true">↗</span></a>
-      </div>
-
-      <p class="project-desc">Teams now write instruction files to tell AI coding assistants how their project works. Then the project changes and the instructions don't. unrot reads those files, checks them against the actual code, and reports what no longer lines up.</p>
-
-      <div class="case" data-case>
-        <div class="case-head">
-          <span class="case-col-a">The problem</span>
-          <span class="case-col-b">What came of it</span>
-        </div>
-        <div class="case-rule" aria-hidden="true"></div>
-        <div class="case-body">
-          <p class="case-problem">An AI assistant following stale instructions confidently does the wrong thing, and nobody notices, because nothing ever checks whether those instructions are still true.</p>
-          <p class="case-result">Published on npm. Measured accuracy by planting 356 known errors in real instruction files: it caught 354 (99.4%) and raised zero false alarms across 440 correct examples. Ran it on 69 popular open-source projects and reported findings upstream; fixes merged into Microsoft VS Code, PostHog, n8n, and OpenSRE.</p>
-        </div>
-      </div>
-
-      <dl class="facts">
-        <div><dt>My role</dt><dd>Creator and maintainer</dd></div>
-        <div><dt>Built with</dt><dd>TypeScript · npm</dd></div>
-      </dl>
-    </article>
-
-    <article class="project reveal" id="kivo">
-      <header class="project-head">
-        <h3 class="project-title">Kivo</h3>
-        <div class="project-tags">
-          <span class="tag tag-build">Nearing App Store release</span>
-          <span class="tag">Marketplace</span>
-        </div>
-      </header>
-      <p class="project-tagline">Rent sports gear from people nearby, by the hour.</p>
-
-      <div class="project-links">
-        <span class="jump jump-locked">Code kept private</span>
-      </div>
-
-      <p class="project-desc">Kivo turns idle equipment into something rentable. Find gear near you on a map, book it, confirm the handover in person with a code, play, and pay only for the time you actually used. One account both rents and lends.</p>
-
-      <div class="case" data-case>
-        <div class="case-head">
-          <span class="case-col-a">The problem</span>
-          <span class="case-col-b">What came of it</span>
-        </div>
-        <div class="case-rule" aria-hidden="true"></div>
-        <div class="case-body">
-          <p class="case-problem">Trying a new sport means buying equipment you might use twice, while the gear other people already own sits unused in their garages.</p>
-          <p class="case-result">A mobile app where users rent and lend gear, with map search, hourly booking, and handover codes. Bills renters only for time used via Stripe, with automated owner payouts; nearing App Store release.</p>
-        </div>
-      </div>
-
-      <dl class="facts">
-        <div><dt>My role</dt><dd>Founder: product and engineering</dd></div>
-        <div><dt>Built with</dt><dd>React Native · Stripe</dd></div>
-      </dl>
-    </article>
-
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Most of my code is private. I’m happy to walk through any project.</p>
+      <a href="mailto:suvaghela23@gmail.com">suvaghela23@gmail.com</a>
+      <a class="external" href="https://www.linkedin.com/in/suvaghela">LinkedIn</a>
+      <a class="external" href="https://github.com/SVOG23">GitHub</a>
+    </section>
   </div>
-</section>
-
-<!-- ═══════════════ EXPERIENCE ═══════════════ -->
-<section class="section" id="experience">
-  <div class="wrap">
-    <header class="section-head reveal">
-      <p class="label">Experience</p>
-      <h2>Where the work happened.</h2>
-    </header>
-
-    <ol class="roles">
-      <li class="role reveal">
-        <p class="role-date">Mar 2026 – Present</p>
-        <div class="role-body">
-          <h3>Founder &amp; Software Engineer</h3>
-          <p class="role-org">ALPHABYTE · Seattle, WA</p>
-          <ul>
-            <li>Shipped Vouchlist, a network-sourced local recommendations app, to the App Store and Google Play as sole engineer, reaching 80 users. Built and submitted iOS and Android releases using Expo EAS.</li>
-            <li>Established a CI workflow integrated with AI code review where an automated reviewer inspects each GitHub pull request to approve code or return fixes before merging.</li>
-            <li>Protected user data with Supabase row-level security and SHA-256 contact hashing to match friends without storing readable contacts, and integrated phone-OTP authentication via Twilio Verify.</li>
-            <li>Directed AI coding assistants (Claude Code, Codex) across product design, feature planning, testing, and iteration to deliver product features efficiently.</li>
-          </ul>
-        </div>
-      </li>
-
-      <li class="role reveal">
-        <p class="role-date">Jun 2025 – Nov 2025</p>
-        <div class="role-body">
-          <h3>Software Engineer Intern</h3>
-          <p class="role-org">CloudifyAI Solutions, Inc. · Seattle, WA</p>
-          <ul>
-            <li>Developed a Python-based support ticket solution recommender for 2,500+ support tickets using NLTK text cleaning, vector embeddings, and top-5 retrieval of similar past resolutions by cosine similarity, improving on TF-IDF.</li>
-            <li>Built an n8n workflow that sent each incoming ticket to the Python recommender and emailed suggested resolutions back to the customer.</li>
-          </ul>
-        </div>
-      </li>
-
-      <li class="role reveal">
-        <p class="role-date">Aug 2024 – Sep 2024</p>
-        <div class="role-body">
-          <h3>Machine Learning Research Intern</h3>
-          <p class="role-org">Tech Mahindra (Makers Lab) · Redmond, WA</p>
-          <ul>
-            <li>Researched spiking neural networks, focusing on rate and temporal coding as well as STDP for energy-efficient AI systems, and presented findings to leadership.</li>
-          </ul>
-        </div>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- ═══════════════ SKILLS ═══════════════ -->
-<section class="section section-skills" id="skills">
-  <div class="wrap">
-    <header class="section-head reveal">
-      <p class="label">Toolkit</p>
-      <h2>What I work with.</h2>
-    </header>
-
-    <div class="skills">
-      <div class="skill-group reveal">
-        <p class="label">Languages</p>
-        <ul><li>Python</li><li>TypeScript</li><li>Rust</li><li>Java</li><li>SQL</li><li>R</li><li>HTML/CSS</li></ul>
-      </div>
-      <div class="skill-group reveal">
-        <p class="label">Frameworks</p>
-        <ul><li>React</li><li>React Native</li><li>Tauri 2</li><li>Next.js</li></ul>
-      </div>
-      <div class="skill-group reveal">
-        <p class="label">Developer tools</p>
-        <ul><li>Claude Code</li><li>Codex</li><li>Cursor</li><li>Git &amp; GitHub</li><li>n8n</li><li>Expo EAS</li><li>Supabase</li><li>Stripe</li><li>Twilio Verify</li><li>OAuth</li></ul>
-      </div>
-      <div class="skill-group reveal">
-        <p class="label">AI &amp; libraries</p>
-        <ul><li>NLTK</li><li>Vector embeddings</li><li>TF-IDF</li><li>Cosine similarity</li><li>Semantic search</li></ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════ CONTACT ═══════════════ -->
-<section class="section section-contact" id="contact">
-  <div class="wrap">
-    <div class="contact reveal">
-      <p class="label">Contact</p>
-      <h2>If any of this is close to what your team does, let's talk.</h2>
-      <p class="contact-body">
-        I'm open to software engineering and machine learning internships and new-grad roles.
-        Most of the code above is private, but I'm glad to walk through any of it. Just ask.
-      </p>
-
-      <div class="boundary-rule contact-rule" aria-hidden="true"></div>
-
-      <ul class="contact-list">
-        <li>
-          <span class="label">Email</span>
-          <a href="mailto:suvaghela23@gmail.com">suvaghela23@gmail.com<span class="jump-arrow" aria-hidden="true">↗</span></a>
-        </li>
-        <li>
-          <span class="label">LinkedIn</span>
-          <a href="https://www.linkedin.com/in/suvaghela" target="_blank" rel="noopener">linkedin.com/in/suvaghela<span class="jump-arrow" aria-hidden="true">↗</span></a>
-        </li>
-        <li>
-          <span class="label">GitHub</span>
-          <a href="https://github.com/SVOG23" target="_blank" rel="noopener">github.com/SVOG23<span class="jump-arrow" aria-hidden="true">↗</span></a>
-        </li>
-      </ul>
-    </div>
-  </div>
-</section>
-
 </main>
-
-<footer class="footer">
-  <div class="wrap footer-inner">
-    <p>© <span id="year">2026</span> Suraj Vaghela · Seattle, WA</p>
-    <nav class="footer-links" aria-label="Contact">
-      <a href="mailto:suvaghela23@gmail.com">
-        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 6.5 9 6.4 9-6.4"/></svg>
-        Email
-      </a>
-      <a href="https://www.linkedin.com/in/suvaghela" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="currentColor" stroke="none"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-.95 1.83-1.95 3.76-1.95C21.6 8.75 23 11 23 14.3V21h-4v-5.9c0-1.4-.03-3.2-2-3.2-2 0-2.3 1.5-2.3 3.1V21h-4V9Z"/></svg>
-        LinkedIn
-      </a>
-      <a href="https://github.com/SVOG23" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="currentColor" stroke="none"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.9 10.9c.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.4-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.9 1.2 1.9 1.2 3.2 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg>
-        GitHub
-      </a>
-    </nav>
-  </div>
-</footer>
-
-<script src="assets/main.js?v=20260923"></script>
+<footer class="wrap">© <span id="year">2026</span> Suraj Vaghela <a href="#top">Back to top ↑</a></footer>
+<script src="assets/main.js?v=20261229-1"></script>
 </body>
 </html>
